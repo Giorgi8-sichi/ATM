@@ -32,3 +32,4 @@
 /Users/giorgisichinava/Desktop/C#/ATM/ATM/bin/Debug/net10.0/System.Text.Encodings.Web.dll
 /Users/giorgisichinava/Desktop/C#/ATM/ATM/bin/Debug/net10.0/System.Text.Json.dll
 /Users/giorgisichinava/Desktop/C#/ATM/ATM/bin/Debug/net10.0/runtimes/browser/lib/net10.0/System.Text.Encodings.Web.dll
+/Users/giorgisichinava/Desktop/C#/ATM/ATM/obj/Debug/net10.0/ATM.sourcelink.json

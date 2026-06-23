@@ -93,35 +93,61 @@ public class BankSystem
     }
 
 
-    public bool ConvertCurrency(string currency, double amountGEL)
+    public bool ConvertCurrency(string currencyOption, double amount)
     {
-        if (amountGEL < 0) return false;
-        if (amountGEL > _currentUser.amountGEL) return false;
+        if (amount <= 0) return false;
         
         var usdPrice = 2.65;
         var eurPrice = 3.04;
-
-        if (currency.Trim().ToLower() == "usd")
+        switch (currencyOption.Trim().ToLower())
         {
-            var calculateUSD = amountGEL / usdPrice;
-            _currentUser.amountUSD += Math.Round(calculateUSD, 2);
+            case "geltousd":
+                if (amount > _currentUser.amountGEL) return false;
+                _currentUser.amountUSD += Math.Round(amount / usdPrice, 2);
+                _currentUser.amountGEL -= amount;
+                break;
+            
+            case "geltoeur":
+                if (amount > _currentUser.amountGEL) return false; 
+                _currentUser.amountEUR += Math.Round(amount / eurPrice, 2);
+                _currentUser.amountGEL -= amount;
+                break;
+            
+            case "usdtogel":
+                if (amount > _currentUser.amountUSD) return false; 
+                _currentUser.amountGEL += Math.Round(amount * usdPrice, 2);
+                _currentUser.amountUSD -= amount;
+                break;
+        
+            case "usdtoeur":
+                if (amount > _currentUser.amountUSD) return false; 
+                var usdToGel = amount * usdPrice;
+                _currentUser.amountEUR += Math.Round(usdToGel / eurPrice, 2);
+                _currentUser.amountUSD -= amount;
+                break;
+            
+            case "eurtogel":
+                if (amount > _currentUser.amountEUR) return false; 
+                _currentUser.amountGEL += Math.Round(amount * eurPrice, 2);
+                _currentUser.amountEUR -= amount;
+                break;
+            
+            case "eurtousd":
+                if (amount > _currentUser.amountEUR) return false; 
+                var eurToGel = amount * eurPrice;
+                _currentUser.amountUSD += Math.Round(eurToGel / usdPrice, 2); 
+                _currentUser.amountEUR -= amount;
+                break;
+            
+            default:
+                return false; 
         }
-        else if (currency.Trim().ToLower() == "eur")
-        {
-            var calculateEUR = amountGEL / eurPrice;
-            _currentUser.amountEUR += Math.Round(calculateEUR, 2);
-        }
-        else
-        {
-            return false;
-        }
-        _currentUser.amountGEL -= amountGEL;
         
         _currentUser.transactionHistory.Add(new TransactionHistory
         {
             transactionDate = DateTime.Now,
-            transactionType = "ConvertCurrency",
-            amountGEL = amountGEL,
+            transactionType = $"Convert {currencyOption.ToUpper()}",
+            amountGEL = _currentUser.amountGEL,
             amountUSD = _currentUser.amountUSD,
             amountEUR = _currentUser.amountEUR,
         });

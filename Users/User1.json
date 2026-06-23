@@ -36,11 +36,46 @@
         "amountGEL": 0.0,
         "amountUSD": 0.0,
         "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-23T20:23:18.664486+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-23T20:24:03.573683+04:00",
+        "transactionType": "Convert EURTOGEL",
+        "amountGEL": 504.0,
+        "amountUSD": 0.0,
+        "amountEUR": 31.580000000000013
+      },
+      {
+        "transactionDate": "2026-06-23T20:24:06.191176+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-23T20:24:32.602037+04:00",
+        "transactionType": "Convert EURTOUSD",
+        "amountGEL": 504.0,
+        "amountUSD": 34.42,
+        "amountEUR": 1.5800000000000125
+      },
+      {
+        "transactionDate": "2026-06-23T20:24:37.771838+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
       }
     ],
-    "amountGEL": 200.0,
-    "amountUSD": 0.0,
-    "amountEUR": 131.58
+    "amountGEL": 504.0,
+    "amountUSD": 34.42,
+    "amountEUR": 1.5800000000000125
   },
   {
     "firstName": "Anna",

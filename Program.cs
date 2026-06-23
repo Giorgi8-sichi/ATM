@@ -113,9 +113,15 @@ class Program
                                 Console.WriteLine(successPin ? "PIN changed successfully!" : "Invalid PIN format!" );
                                 break;
                             case AtmOptions.ConvertCurrency:
-                                Console.Write("Enter currency (USD/EUR): ");
+                                Console.WriteLine("1.Enter currency option GelToUsd ");
+                                Console.WriteLine("2.Enter currency option GelToEur ");
+                                Console.WriteLine("3.Enter currency option UsdToGel ");
+                                Console.WriteLine("4.Enter currency option UsdToEur ");
+                                Console.WriteLine("5.Enter currency option EurToGel ");
+                                Console.WriteLine("6.Enter currency option EurToUsd ");
+                                Console.Write("Select an option: ");
                                 var currency = Console.ReadLine();
-                                Console.WriteLine("Enter amount in GEL to convert: ");
+                                Console.WriteLine("Enter amount to convert: ");
                                 if (double.TryParse(Console.ReadLine(), out double crrencyConverterAmount))
                                 {
                                     var successConvertCurrency = userBank.ConvertCurrency(currency, crrencyConverterAmount);

@@ -1,0 +1,179 @@
+[
+  {
+    "firstName": "John",
+    "lastName": "Doe",
+    "cardDetails": {
+      "cardNumber": "1234-5678-9012-3456",
+      "expirationDate": "12/25",
+      "CVC": "123"
+    },
+    "pinCode": "1234",
+    "transactionHistory": [
+      {
+        "transactionDate": "2026-06-22T18:47:57.860391+04:00",
+        "transactionType": "Deposit",
+        "amountGEL": 600.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T19:59:31.8618+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T20:00:15.319493+04:00",
+        "transactionType": "ConvertCurrency",
+        "amountGEL": 400.0,
+        "amountUSD": 0.0,
+        "amountEUR": 131.58
+      },
+      {
+        "transactionDate": "2026-06-22T20:00:23.389038+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      }
+    ],
+    "amountGEL": 200.0,
+    "amountUSD": 0.0,
+    "amountEUR": 131.58
+  },
+  {
+    "firstName": "Anna",
+    "lastName": "Smith",
+    "cardDetails": {
+      "cardNumber": "4321-8765-2109-6543",
+      "expirationDate": "08/26",
+      "CVC": "456"
+    },
+    "pinCode": "4444",
+    "transactionHistory": [
+      {
+        "transactionDate": "2026-06-22T15:41:32.134881+04:00",
+        "transactionType": "Deposit",
+        "amountGEL": 500.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T15:41:32.152887+04:00",
+        "transactionType": "Withdraw",
+        "amountGEL": 300.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T15:41:32.153038+04:00",
+        "transactionType": "ChangePinCode",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T15:41:32.157591+04:00",
+        "transactionType": "ConvertCurrency",
+        "amountGEL": 100.0,
+        "amountUSD": 37.735849056603776,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T15:41:32.157793+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T18:55:37.458229+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T18:57:27.583627+04:00",
+        "transactionType": "Withdraw",
+        "amountGEL": 20.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T19:04:04.990808+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T19:05:49.19701+04:00",
+        "transactionType": "ChangePinCode",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T19:06:20.853785+04:00",
+        "transactionType": "ConvertCurrency",
+        "amountGEL": 30.0,
+        "amountUSD": 37.735849056603776,
+        "amountEUR": 9.868421052631579
+      },
+      {
+        "transactionDate": "2026-06-22T19:06:26.348625+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T19:16:12.995907+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T19:16:59.674341+04:00",
+        "transactionType": "ConvertCurrency",
+        "amountGEL": 40.0,
+        "amountUSD": 37.735849056603776,
+        "amountEUR": 23.02842105263158
+      },
+      {
+        "transactionDate": "2026-06-22T19:17:03.041261+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      },
+      {
+        "transactionDate": "2026-06-22T19:19:23.050066+04:00",
+        "transactionType": "CheckBalance",
+        "amountGEL": 0.0,
+        "amountUSD": 0.0,
+        "amountEUR": 0.0
+      }
+    ],
+    "amountGEL": 10.0,
+    "amountUSD": 37.735849056603776,
+    "amountEUR": 23.02842105263158
+  },
+  {
+    "firstName": "Giorgi",
+    "lastName": "Beridze",
+    "cardDetails": {
+      "cardNumber": "9876-5432-1098-7654",
+      "expirationDate": "03/27",
+      "CVC": "789"
+    },
+    "pinCode": "9012",
+    "transactionHistory": [],
+    "amountGEL": 0.0,
+    "amountUSD": 0.0,
+    "amountEUR": 0.0
+  }
+]

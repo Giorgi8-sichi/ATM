@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "0x8hZ6/xWnk=",
+  "success": true,
+  "projectFilePath": "/Users/giorgisichinava/Desktop/C#/ATM/ATM/ATM.csproj",
+  "expectedPackageFiles": [
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.configuration/11.0.0-preview.5.26302.115/microsoft.extensions.configuration.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.configuration.abstractions/11.0.0-preview.5.26302.115/microsoft.extensions.configuration.abstractions.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.configuration.binder/11.0.0-preview.5.26302.115/microsoft.extensions.configuration.binder.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.dependencyinjection/11.0.0-preview.5.26302.115/microsoft.extensions.dependencyinjection.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/11.0.0-preview.5.26302.115/microsoft.extensions.dependencyinjection.abstractions.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.logging/11.0.0-preview.5.26302.115/microsoft.extensions.logging.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.logging.abstractions/11.0.0-preview.5.26302.115/microsoft.extensions.logging.abstractions.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.logging.configuration/11.0.0-preview.5.26302.115/microsoft.extensions.logging.configuration.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.logging.console/11.0.0-preview.5.26302.115/microsoft.extensions.logging.console.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.options/11.0.0-preview.5.26302.115/microsoft.extensions.options.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.options.configurationextensions/11.0.0-preview.5.26302.115/microsoft.extensions.options.configurationextensions.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/microsoft.extensions.primitives/11.0.0-preview.5.26302.115/microsoft.extensions.primitives.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/newtonsoft.json/13.0.5-beta1/newtonsoft.json.13.0.5-beta1.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/system.diagnostics.diagnosticsource/11.0.0-preview.5.26302.115/system.diagnostics.diagnosticsource.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/system.io.pipelines/11.0.0-preview.5.26302.115/system.io.pipelines.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/system.text.encodings.web/11.0.0-preview.5.26302.115/system.text.encodings.web.11.0.0-preview.5.26302.115.nupkg.sha512",
+    "/Users/giorgisichinava/.nuget/packages/system.text.json/11.0.0-preview.5.26302.115/system.text.json.11.0.0-preview.5.26302.115.nupkg.sha512"
+  ],
+  "logs": []
+}
